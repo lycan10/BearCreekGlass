@@ -1,8 +1,8 @@
 import React from 'react'
 
-const CTACard = ({icon, title}) => {
+const CTACard = ({className ,icon, title}) => {
   return (
-    <div className='ctacard'>
+    <div className={`ctacard ${className}`}>
         <div className="cta-icon-container">
             {icon}
         </div>

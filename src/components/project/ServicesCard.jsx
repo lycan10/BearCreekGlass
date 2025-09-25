@@ -1,5 +1,5 @@
 import React from 'react'
-import "./services.css"
+import "../services/services.css"
 
 const ServicesCard = ({img, title, }) => {
   return (

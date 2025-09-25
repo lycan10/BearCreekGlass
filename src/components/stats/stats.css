@@ -1,5 +1,5 @@
 .stats{
-    background-color: black; 
+    background-color: var(--background-color2); 
 }
 .stats-container{
     padding: 4rem 8rem 6rem;
@@ -49,7 +49,7 @@ margin-right: 0rem;
     row-gap: 1rem;
  }
 .stats-card-container{
-    background-color: rgba(128, 128, 128, 0.5);
+    background-color: var(--background-color);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -60,7 +60,7 @@ margin-right: 0rem;
 }
 
 .stats-card-container h4{
-    color: var(--background-color) !important;
+    color: white;
     font-family: var(--font-family);
     font-weight: 400;
     font-size: 40px;
@@ -71,8 +71,8 @@ margin-right: 0rem;
     color: white;
     opacity: 0.5;
     font-family: var(--font-family);
-    font-weight: 300;
-    font-size: 16px;
+    font-weight: 500;
+    font-size: 14px;
     letter-spacing: 0;
     margin: 0;
 }
@@ -84,10 +84,9 @@ margin-right: 0rem;
     
     .stats-main-text p{
         color: white;
-        color: white;
         font-family: var(--font-family);
         font-weight: 400;
-        font-size: 15px;
+        font-size: 16px;
         line-height: 1.75rem;
         margin: 0 0 0.5rem;
     }
@@ -99,10 +98,9 @@ margin-right: 0rem;
     }
     .stats-main-text p{
         color: white;
-        color: white;
         font-family: var(--font-family);
         font-weight: 400;
-        font-size: 15px;
+        font-size: 16px;
         line-height: 1.75rem;
         margin: 0 0 0.5rem;
     }
@@ -113,7 +111,6 @@ margin-right: 0rem;
         row-gap: 1rem;
      }
      .stats-card-container{
-        background-color: rgba(128, 128, 128, 0.5);
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -122,7 +119,6 @@ margin-right: 0rem;
         border-radius: 10px;
     }
     .stats-card-container h4{
-        color: var(--background-color) !important;
         font-family: var(--font-family);
         font-weight: 400;
         font-size: 27px;
@@ -146,7 +142,7 @@ margin-right: 0rem;
         color: white;
         font-family: var(--font-family);
         font-weight: 400;
-        font-size: 15px;
+        font-size: 16px;
         line-height: 1.75rem;
         margin: 0 0 0.5rem;
     }
@@ -157,7 +153,6 @@ margin-right: 0rem;
         row-gap: 1rem;
      }
      .stats-card-container{
-        background-color: rgba(128, 128, 128, 0.5);
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -166,7 +161,6 @@ margin-right: 0rem;
         border-radius: 10px;
     }
     .stats-card-container h4{
-        color: var(--background-color) !important;
         font-family: var(--font-family);
         font-weight: 400;
         font-size: 27px;
@@ -183,7 +177,7 @@ margin-right: 0rem;
 
 @media screen and (max-width: 500px) {
     .stats-container{
-        padding: 1.5rem 1.5rem 2rem;
+        padding: 1.5rem 1.5rem 3rem;
     }
     .stats-display-container{
         display: grid;
@@ -192,7 +186,6 @@ margin-right: 0rem;
         row-gap: 2rem;
     }
     .stats-main-text p{
-        color: white;
         color: white;
         font-family: var(--font-family);
         font-weight: 400;
@@ -207,7 +200,6 @@ margin-right: 0rem;
         row-gap: 1rem;
      }
      .stats-card-container{
-        background-color: rgba(128, 128, 128, 0.5);
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -216,7 +208,6 @@ margin-right: 0rem;
         border-radius: 10px;
     }
     .stats-card-container h4{
-        color: var(--background-color) !important;
         font-family: var(--font-family);
         font-weight: 400;
         font-size: 27px;
@@ -243,7 +234,6 @@ margin-right: 0rem;
     }
     .stats-main-text p{
         color: white;
-        color: white;
         font-family: var(--font-family);
         font-weight: 400;
         font-size: 15px;
@@ -257,7 +247,6 @@ margin-right: 0rem;
         row-gap: 1rem;
      }
      .stats-card-container{
-        background-color: rgba(128, 128, 128, 0.5);
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -266,7 +255,6 @@ margin-right: 0rem;
         border-radius: 10px;
     }
     .stats-card-container h4{
-        color: var(--background-color) !important;
         font-family: var(--font-family);
         font-weight: 400;
         font-size: 27px;

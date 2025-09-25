@@ -8,7 +8,7 @@
     
 }
 .reviews{
-padding: 2rem 0 12rem;
+padding: 2rem 0 3rem;
 }
 .reviews h1{
     color: white;
@@ -103,7 +103,7 @@ margin-bottom: 1rem;
     display: flex;
     justify-content: center;
     align-items: center;
-    
+    cursor: pointer;
 }
 .reviews-button p{
     background-color: var(--background-color);
@@ -173,7 +173,7 @@ margin-bottom: 1rem;
            position: relative; 
        }
        .reviews{
-        padding: 2rem 0 10rem;
+        padding: 2rem 0 3rem;
         }
         .reviews-cards-container {
             column-count: 2;      /* 2 columns */
@@ -190,7 +190,7 @@ margin-bottom: 1rem;
            position: relative; 
        }
        .reviews{
-        padding: 2rem 0 9rem;
+        padding: 2rem 0 2rem;
         }
 
         .reviews-cards-container {
@@ -267,7 +267,7 @@ margin-bottom: 1rem;
            position: relative; 
        }
        .reviews{
-        padding: 1rem 0 8rem;
+        padding: 1rem 0 2rem;
         }
 
         .reviews-cards-container {
@@ -344,7 +344,7 @@ margin-bottom: 1rem;
            position: relative; 
        }
        .reviews{
-        padding: 1rem 0 6rem;
+        padding: 1rem 0 1.5rem;
         }
 
         .reviews-cards-container {

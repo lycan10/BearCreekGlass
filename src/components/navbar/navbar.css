@@ -5,27 +5,31 @@
     z-index: 20;
 }
 .navbar-container{
-    background-color: black;
+    background-color: rgba(255, 255, 255, 0.5);
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     margin: 2rem 6rem;
-    padding: 0.75rem 2rem;
+    padding: 0.5rem 2rem;
+    border-radius: 1rem;
     
 }
 .navbar-container-mobile{
     display: none;
 }
 .navbar-logo{
-    width: 150px;
-    height: 35px;
+    width: 90px;
+    height: 90px;
+    background-color: white;
+    border-radius: 50%;
+    padding-right: 0.2rem;
     cursor: pointer;
 }
 .navbar-logo img{
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
 }
 .navbar-menu{
     display: flex;
@@ -35,14 +39,14 @@
 }
 .navbar-menu p{ 
    padding-left: 3rem; 
-   color: white; 
+   color: black; 
    font-family: var(--font-family);
    font-weight: 500;
    font-size: 15px;
    cursor: pointer;
 }
 .navbar-menu a{
-    color: white;
+    color: black;
     text-decoration: none; 
 }
 .navbar-menu a:hover{
@@ -60,14 +64,27 @@
     border: 1px solid var(--background-color);
     border-radius: 3px;
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 .navbar-quote p{
-    color: white;
+    color: var(--background-color);
     font-family: var(--font-family);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 14px;
     padding: 0;
     margin: 0;
+    transition: all 0.3s ease;
+}
+.navbar-quote:hover{
+    border: 1px solid var(--background-color);
+    background-color: var(--background-color);
+    cursor: pointer;
+    color: white !important;
+    transition: all 0.3s ease;
+}
+.navbar-quote:hover p{
+    color: white !important;
+    transition: all 0.3s ease;
 }
 .navbar-book{
     border: 1px solid var(--background-color);
@@ -81,7 +98,7 @@
 .navbar-book p{
     color: white;
     font-family: var(--font-family);
-    font-weight: 600;
+    font-weight: 500;
     font-size: 14px;
     padding: 0;
     margin: 0;
@@ -89,25 +106,20 @@
 
 @media screen and (max-width: 1550px) {
     .navbar-container{
-        background-color: black;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-        margin: 2rem 4rem;
-        padding: 0.75rem 2rem;
+        margin: 1.5rem 4rem;
+        padding: 0.5rem 2rem;
         
     }
-    .navbar-logo{
+    /* .navbar-logo{
         width: 165px;
         height: 35px;
         cursor: pointer;
-    }
+    } */
     .navbar-menu p{
         padding-left: 2rem; 
-        color: white;
+        color: black;
         font-family: var(--font-family);
-        font-weight: 400;
+        font-weight: 500;
         font-size: 14px;
         cursor: pointer;
      }
@@ -119,10 +131,10 @@
         cursor: pointer;
     }
     .navbar-quote p{
-        color: white;
+        color: var(--background-color);
         font-family: var(--font-family);
         font-weight: 600;
-        font-size: 14px;
+        font-size: 13px;
         padding: 0;
         margin: 0;
     }
@@ -150,8 +162,6 @@
     }
    
     .navbar-logo{
-        width: 173px;
-        height: 41px;
         cursor: pointer;
     }
     .navbar-menu p{
@@ -210,19 +220,16 @@
       .navbar-menu {
         position: absolute;
         
-        top: 65px;
+        top: 120px;
         right: 0;
         width: 100%;
         height: 0;
         background: black;
         overflow: hidden;
         transition: height 0.3s ease-in-out;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
+       
       }
-      
+     
       .navbar-menu.active {
         height: 100vh;
       }
@@ -233,7 +240,14 @@
         cursor: pointer;
         padding-left: 0;
       }
-      
+      .navbar-menu-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: -15rem;
+
+      }
       .navbar-menu p a {
         text-decoration: none;
         color: white;
@@ -280,6 +294,12 @@
             overflow: hidden;
             height: 100vh; /* keeps it locked */
           }
+          .no-scroll {
+            overflow: hidden;
+            height: 100%;
+            position: fixed;
+            width: 100%;
+          }
       
 }
 
@@ -288,7 +308,7 @@
     .navbar-quote {
         margin-left: 0;
         width: 125px;
-        height: 50px;
+        height: 40px;
         display: flex;
           flex-direction: column;
           justify-content: center;
@@ -298,7 +318,7 @@
       .navbar-book {
       margin-left: 0;
       width: 125px;
-      height: 50px;
+      height: 40px;
       display: flex;
         flex-direction: column;
         justify-content: center;
@@ -306,11 +326,19 @@
       }
 }
 @media screen and (max-width: 500px) {
+    .navbar-logo{
+        width: 75px;
+        height: 75px;
+        background-color: white;
+        border-radius: 100%;
+        padding-right: 0.2rem;
+        cursor: pointer;
+    }
      
     .navbar-quote {
         margin-left: 0;
-        width: 135px;
-        height: 50px;
+        width: 120px;
+        height: 35px;
         display: flex;
           flex-direction: column;
           justify-content: center;
@@ -320,7 +348,37 @@
       .navbar-book {
       margin-left: 0;
       width: 120px;
-      height: 50px;
+      height: 35px;
+      display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+}
+@media screen and (max-width: 350px) {
+    .navbar-logo{
+        width: 75px;
+        height: 75px;
+        background-color: white;
+        border-radius: 100%;
+        padding-right: 0.2rem;
+        cursor: pointer;
+    }
+     
+    .navbar-quote {
+        margin-left: 0;
+        width: 100px;
+        height: 35px;
+        display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          margin-bottom: 1rem;
+      }
+      .navbar-book {
+      margin-left: 0;
+      width: 100px;
+      height: 35px;
       display: flex;
         flex-direction: column;
         justify-content: center;

@@ -6,35 +6,49 @@ const About = () => {
   const [showMore, setShowMore] = useState(false);
   return (
     <div className="about">
-      <div className="about-container">
+      <div className="about-container" id="about">
         <div className="about-title">
           <h1>About</h1>
         </div>
         <div className="about-content">
           <p>
-            <span style={{ fontWeight: "bold" }}>Madison Power Systems</span>{" "}
-            has been solving tough equipment problems since 1967. What began as
-            a small alternator and starter shop focused on rebuilding electrical
-            components has grown into a trusted name in custom cable solutions
-            for automotive, commercial, and industrial applications.{" "}
+            <strong>Bear Creek Glass</strong> is passionate about
+            bringing clarity, style, and functionality to every space we touch.
+            For years, our team has been the trusted choice for homeowners,
+            builders, and businesses seeking exceptional window and glass
+            solutions across the real estate market. From contemporary homes to
+            large commercial projects, we pride ourselves on elevating
+            properties with custom glass installations that blend beauty and
+            practicality.
           </p>
 
           <div className={`about-extra ${showMore ? "open" : ""}`}>
-            <p>
-              Over the years, we expanded our capabilities beyond electrical
-              rebuilds, adding control cables, parking brake systems, levers,
-              and components to meet the evolving needs of our customers. Today,
-              we specialize in custom parking brake cables and levers for
-              trailers, as well as hard-to-find or discontinued control cables
-              for equipment that's no longer supported by the OEM.
-            </p>
-            <p>
-              From vintage tractors to modern utility trailers, we keep vital
-              equipment in service with precision-built parts and personalized
-              support. Whether you need a replacement for a discontinued cable
-              or a brand-new solution designed from scratch, our team has the
-              expertise to build it.
-            </p>
+          <p>
+            We believe that glass is more than a material — it’s a way to
+            transform light, space, and atmosphere. That’s why we combine
+            time-honored craftsmanship with innovative techniques to create
+            results that are as striking as they are durable. Every project is
+            approached with an eye for detail and a commitment to delivering
+            seamless, lasting finishes.
+          </p>
+
+          <p>
+            Our expertise covers a wide range of applications, including
+            residential windows, custom shower enclosures, glass railings,
+            storefronts, and commercial partitions. Whether you’re refreshing a
+            single room, enhancing curb appeal, or designing an entire building,
+            we provide solutions tailored to your vision and needs. No matter
+            the scale, we treat every installation with precision and care.
+          </p>
+
+          <p>
+            Above all, we value the trust our clients place in us. At Bear Creek
+            Glass, we stand behind our work with integrity and personalized
+            service, ensuring every customer enjoys a smooth experience from
+            consultation to completion. With premium materials, thoughtful
+            design, and meticulous installation, we make sure your glass
+            features look stunning and perform beautifully for years to come.
+          </p>
           </div>
           <div
             className="about-learn-more"
